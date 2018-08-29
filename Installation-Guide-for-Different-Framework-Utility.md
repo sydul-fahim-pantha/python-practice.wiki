@@ -2,7 +2,7 @@
 # Django Setup Guide for Beginner
 
 * This is recommended that you read the whole documentation for a better understanding 
-* Otherwise you can just jump to the section [All the Commands in a nutshell](#all-the-commands-in-a-nutshell-for-desperate-developer)
+* Otherwise you can just jump to the section [All the Commands in a Nutshell](#all-the-commands-in-a-nutshell-for-desperate-developer)
 
 ## Install pip 
 * The easiest is to use the standalone pip installer.
