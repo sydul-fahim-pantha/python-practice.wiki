@@ -35,5 +35,6 @@
 `$ virtualenv ~/.virtualenvs/django-version`  
 `$ source ~/.virtualenvs/django-version/bin/activate`  
 `$ pip3 install Django==Django-version`  
+`$ python3`    
 `>>> import django`    
 `>>> print()django.get_version()`   
