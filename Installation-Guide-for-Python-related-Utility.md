@@ -26,7 +26,7 @@
 `$ pip3 install Django==Django-version`
 * Verifying the installation  
 `>>> import django`  
-`>>> print()django.get_version()` 
+`>>> print(django.get_version())` 
 
 ## All the Commands in a Nutshell (For Desperate Developer)
 `$ sudo apt-get install python3-pip`  
@@ -37,4 +37,4 @@
 `$ pip3 install Django==Django-version`  
 `$ python3`    
 `>>> import django`    
-`>>> print()django.get_version()`   
+`>>> print(django.get_version())`   
